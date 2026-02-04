@@ -1,0 +1,25 @@
+{
+    "theme": "default",
+    "auto_save_reports": true,
+    "auto_open_report": false,
+    "show_tooltips": true,
+    "backup_reports": true,
+    "backup_count": 10,
+    "default_log_path": "C:/Users/abe/Desktop/Projekten/grünplan-Pro",
+    "max_history": 100,
+    "monitoring_interval": 2,
+    "export_format": "txt",
+    "recent_apps": [],
+    "recent_log_paths": [],
+    "recent_targets": [],
+    "remote_profiles": [
+        {
+            "host": "R:\\Taner",
+            "port": "22",
+            "auth_method": "key",
+            "timestamp": "2025-12-12T15:14:37.997850"
+        }
+    ],
+    "auto_save": true,
+    "notifications": true
+}

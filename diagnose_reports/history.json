@@ -1,0 +1,106 @@
+[
+    {
+        "id": 4,
+        "date": "2025-12-12 12:16:49",
+        "app": "SAP",
+        "errors": 0,
+        "warnings": 2,
+        "status": "Abgeschlossen",
+        "duration": "0s",
+        "details": "Fehler: 0, Warnungen: 2"
+    },
+    {
+        "id": 3,
+        "date": "2025-12-12 12:16:20",
+        "app": "SAP",
+        "errors": 0,
+        "warnings": 2,
+        "status": "Abgeschlossen",
+        "duration": "0s",
+        "details": "Fehler: 0, Warnungen: 2"
+    },
+    {
+        "id": 2,
+        "date": "2025-12-12 12:15:16",
+        "app": "Java",
+        "errors": 0,
+        "warnings": 2,
+        "status": "Abgeschlossen",
+        "duration": "0s",
+        "details": "Fehler: 0, Warnungen: 2"
+    },
+    {
+        "id": 1,
+        "date": "2025-12-12 12:13:49",
+        "app": "Java",
+        "errors": 0,
+        "warnings": 2,
+        "status": "Abgeschlossen",
+        "duration": "0s",
+        "details": "Fehler: 0, Warnungen: 2"
+    },
+    {
+        "timestamp": "2025-12-12 15:18:45",
+        "target": "localhost",
+        "options": {
+            "process": true,
+            "resources": true,
+            "network": true
+        }
+    },
+    {
+        "timestamp": "2025-12-12 15:19:52",
+        "target": "localhost",
+        "options": {
+            "process": true,
+            "resources": true,
+            "network": true
+        }
+    },
+    {
+        "timestamp": "2025-12-12 15:22:19",
+        "target": "localhost",
+        "options": {
+            "process": true,
+            "resources": true,
+            "network": true
+        }
+    },
+    {
+        "timestamp": "2025-12-12 15:23:04",
+        "target": "localhost",
+        "options": {
+            "process": true,
+            "resources": true,
+            "network": true
+        }
+    },
+    {
+        "timestamp": "2025-12-12 15:24:42",
+        "target": "192.168.1.1",
+        "options": {
+            "process": true,
+            "resources": true,
+            "network": true
+        }
+    },
+    {
+        "timestamp": "2025-12-12 15:26:18",
+        "target": "localhost",
+        "options": {
+            "process": true,
+            "resources": true,
+            "network": true
+        }
+    },
+    {
+        "timestamp": "2025-12-15 14:47:27",
+        "target": "lokal",
+        "status": "success"
+    },
+    {
+        "timestamp": "2025-12-15 14:56:24",
+        "target": "lokal",
+        "status": "success"
+    }
+]

@@ -1,0 +1,53 @@
+[{
+  "auto_save_reports": true,
+  "auto_open_report": false,
+  "default_log_path": "C:\\Logs",
+  "recent_apps": [
+    "SAP",
+    "Oracle",
+    "Tomcat",
+    "IIS",
+    "Apache"
+  ],
+  "recent_log_paths": [
+    "C:\\Program Files\\Application\\logs",
+    "/var/log"
+  ],
+  "check_interval": 5,
+  "max_history": 100,
+  "notify_on_error": true,
+  "show_tooltips": true,
+  "theme": "default",
+  "language": "de",
+  "export_format": "txt",
+  "monitoring_interval": 2,
+  "enable_sounds": false,
+  "backup_reports": true,
+  "backup_count": 10
+},
+{
+  "auto_save_reports": false,
+  "auto_open_report": true,
+  "default_log_path": "/var/logs",
+  "recent_apps": [
+    "Nginx",
+    "MySQL",
+    "PostgreSQL"
+  ],
+  "recent_log_paths": [
+    "/usr/local/app/logs",
+    "D:\\AppLogs"
+  ],
+  "check_interval": 10,
+  "max_history": 50,
+  "notify_on_error": false,
+  "show_tooltips": false,
+  "theme": "dark",
+  "language": "en",
+  "export_format": "pdf",
+  "monitoring_interval": 5,
+  "enable_sounds": true,
+  "backup_reports": false,
+  "backup_count": 5
+}
+]

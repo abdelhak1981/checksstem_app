@@ -1,0 +1,26 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: Diagnose Tool",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/diagnostic_tool.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "cwd": "${workspaceFolder}",
+            "env": {
+                "PYTHONPATH": "${workspaceFolder}"
+            }
+        },
+        {
+            "name": "Python: Mit Debugger",
+            "type": "python",
+            "request": "launch",
+            "program": "${workspaceFolder}/diagnostic_tool.py",
+            "console": "integratedTerminal",
+            "justMyCode": false,
+            "stopOnEntry": false
+        }
+    ]
+}

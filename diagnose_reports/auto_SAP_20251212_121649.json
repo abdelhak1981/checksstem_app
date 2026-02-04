@@ -1,0 +1,969 @@
+{
+    "app_name": "SAP",
+    "timestamp": "2025-12-12T12:16:43.315991",
+    "log_path": "C:/Users/abe/Desktop/Projekten/hospitalMS",
+    "system_info": {
+        "system": "Windows",
+        "platform": "Windows-10-10.0.19045-SP0",
+        "processor": "Intel64 Family 6 Model 94 Stepping 3, GenuineIntel",
+        "architecture": "64bit",
+        "python_version": "3.14.0",
+        "hostname": "MEDPC01",
+        "windows_version": [
+            "10",
+            "10.0.19045",
+            "SP0",
+            "Multiprocessor Free"
+        ],
+        "ram_total_gb": 7.88,
+        "ram_available_gb": 1.14,
+        "cpu_count": 4,
+        "cpu_percent": 0.0,
+        "disk_total_gb": 237.85,
+        "disk_free_gb": 9.93
+    },
+    "diagnosis": {
+        "processes": [
+            {
+                "name": "System Idle Process",
+                "cpu_percent": 351.7,
+                "pid": 0,
+                "status": "running",
+                "memory_percent": 9.679661289292166e-05
+            },
+            {
+                "name": "System",
+                "cpu_percent": 1.5,
+                "pid": 4,
+                "status": "running",
+                "memory_percent": 0.001645542419179668
+            },
+            {
+                "name": "Registry",
+                "cpu_percent": 0.0,
+                "pid": 108,
+                "status": "running",
+                "memory_percent": 0.6322754754165643
+            },
+            {
+                "name": "smss.exe",
+                "cpu_percent": 0.0,
+                "pid": 452,
+                "status": "running",
+                "memory_percent": 0.0017907373385190506
+            },
+            {
+                "name": "csrss.exe",
+                "cpu_percent": 0.0,
+                "pid": 608,
+                "status": "running",
+                "memory_percent": 0.026425475319767612
+            },
+            {
+                "name": "wininit.exe",
+                "cpu_percent": 0.0,
+                "pid": 692,
+                "status": "running",
+                "memory_percent": 0.007501737499201428
+            },
+            {
+                "name": "msedge.exe",
+                "cpu_percent": 0.0,
+                "pid": 712,
+                "status": "running",
+                "memory_percent": 0.0903112398290959
+            },
+            {
+                "name": "services.exe",
+                "cpu_percent": 0.0,
+                "pid": 764,
+                "status": "running",
+                "memory_percent": 0.07787287507235548
+            },
+            {
+                "name": "lsass.exe",
+                "cpu_percent": 0.1,
+                "pid": 772,
+                "status": "running",
+                "memory_percent": 0.18681746288333878
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 812,
+                "status": "running",
+                "memory_percent": 0.05236696757507061
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 916,
+                "status": "running",
+                "memory_percent": 0.17796057280363645
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.1,
+                "pid": 976,
+                "status": "running",
+                "memory_percent": 0.3383525603672076
+            },
+            {
+                "name": "explorer.exe",
+                "cpu_percent": 0.2,
+                "pid": 1008,
+                "status": "running",
+                "memory_percent": 1.1040137683502178
+            },
+            {
+                "name": "fontdrvhost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1016,
+                "status": "running",
+                "memory_percent": 0.0014519491933938247
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1104,
+                "status": "running",
+                "memory_percent": 0.01693940725626129
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1108,
+                "status": "running",
+                "memory_percent": 0.034846780641451795
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1112,
+                "status": "running",
+                "memory_percent": 0.03746028918956068
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1132,
+                "status": "running",
+                "memory_percent": 0.0362019332219527
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1216,
+                "status": "running",
+                "memory_percent": 0.02473153459414148
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1232,
+                "status": "running",
+                "memory_percent": 0.08397106168460952
+            },
+            {
+                "name": "IntelCpHDCPSvc.exe",
+                "cpu_percent": 0.0,
+                "pid": 1248,
+                "status": "running",
+                "memory_percent": 0.0015971441127332073
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1284,
+                "status": "running",
+                "memory_percent": 0.013212737659883806
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.1,
+                "pid": 1292,
+                "status": "running",
+                "memory_percent": 0.06136905257411232
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1304,
+                "status": "running",
+                "memory_percent": 0.05802956942930653
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1316,
+                "status": "running",
+                "memory_percent": 0.14374297014598866
+            },
+            {
+                "name": "PIconStartup.exe",
+                "cpu_percent": 0.0,
+                "pid": 1320,
+                "status": "running",
+                "memory_percent": 0.0043074492737350135
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1324,
+                "status": "running",
+                "memory_percent": 0.04152574693106339
+            },
+            {
+                "name": "chrome.exe",
+                "cpu_percent": 0.3,
+                "pid": 1332,
+                "status": "running",
+                "memory_percent": 0.47759448801367543
+            },
+            {
+                "name": "ApplicationFrameHost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1504,
+                "status": "running",
+                "memory_percent": 0.004210652660842092
+            },
+            {
+                "name": "MemCompression",
+                "cpu_percent": 1.3,
+                "pid": 1520,
+                "status": "running",
+                "memory_percent": 3.377233823834037
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1532,
+                "status": "running",
+                "memory_percent": 0.10236241813426465
+            },
+            {
+                "name": "IntelCpHeciSvc.exe",
+                "cpu_percent": 0.0,
+                "pid": 1592,
+                "status": "running",
+                "memory_percent": 0.003775067902823944
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.1,
+                "pid": 1620,
+                "status": "running",
+                "memory_percent": 0.05086662007523033
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1640,
+                "status": "running",
+                "memory_percent": 0.05391571338135736
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1712,
+                "status": "running",
+                "memory_percent": 0.031023314432181388
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1716,
+                "status": "running",
+                "memory_percent": 0.11407480829430816
+            },
+            {
+                "name": "RuntimeBroker.exe",
+                "cpu_percent": 0.0,
+                "pid": 1784,
+                "status": "running",
+                "memory_percent": 0.06161104410634463
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1796,
+                "status": "running",
+                "memory_percent": 0.05435129813937551
+            },
+            {
+                "name": "igfxCUIService.exe",
+                "cpu_percent": 0.0,
+                "pid": 1804,
+                "status": "running",
+                "memory_percent": 0.009147279918381096
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1832,
+                "status": "running",
+                "memory_percent": 0.02400555999744457
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1836,
+                "status": "running",
+                "memory_percent": 0.07037113757315404
+            },
+            {
+                "name": "Code.exe",
+                "cpu_percent": 0.1,
+                "pid": 1848,
+                "status": "running",
+                "memory_percent": 1.1010130733505372
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1952,
+                "status": "running",
+                "memory_percent": 0.06775762902504516
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 1968,
+                "status": "running",
+                "memory_percent": 0.014567890240384709
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 2008,
+                "status": "running",
+                "memory_percent": 0.06741884087991992
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 2044,
+                "status": "running",
+                "memory_percent": 0.012196373224508129
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 2056,
+                "status": "running",
+                "memory_percent": 0.06165944241279109
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 2064,
+                "status": "running",
+                "memory_percent": 0.019214127659244948
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 2320,
+                "status": "running",
+                "memory_percent": 0.022747204029836588
+            },
+            {
+                "name": "svchost.exe",
+                "cpu_percent": 0.0,
+                "pid": 2332,
+                "status": "running",
+                "memory_percent": 0.01979490733660248
+            }
+        ],
+        "resources": {
+            "cpu_percent": 3.5,
+            "ram_percent": 85.8,
+            "ram_used_gb": 6.76,
+            "disk_percent": 95.8,
+            "disk_used_gb": 227.92,
+            "net_bytes_sent_mb": 82.99,
+            "net_bytes_recv_mb": 883.42
+        },
+        "log_files": [
+            {
+                "file": "robots.txt",
+                "path": "C:/Users/abe/Desktop/Projekten/hospitalMS\\public\\robots.txt",
+                "has_errors": false
+            }
+        ],
+        "network": {
+            "interfaces": [
+                "Ethernet 2",
+                "LAN-Verbindung",
+                "Kerio Virtual Network",
+                "Loopback Pseudo-Interface 1"
+            ],
+            "active_interfaces": [
+                "Ethernet 2",
+                "Loopback Pseudo-Interface 1"
+            ],
+            "connections": [
+                {
+                    "pid": 1848,
+                    "laddr": [
+                        "192.168.12.140",
+                        62001
+                    ],
+                    "raddr": [
+                        "216.24.57.7",
+                        443
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 3792,
+                    "laddr": [
+                        "127.0.0.1",
+                        43434
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 764,
+                    "laddr": [
+                        "0.0.0.0",
+                        49765
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 14912,
+                    "laddr": [
+                        "192.168.12.140",
+                        60279
+                    ],
+                    "raddr": [
+                        "192.168.12.106",
+                        8009
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 11220,
+                    "laddr": [
+                        "0.0.0.0",
+                        50075
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 1292,
+                    "laddr": [
+                        "0.0.0.0",
+                        5353
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 3712,
+                    "laddr": [
+                        "0.0.0.0",
+                        4500
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 1112,
+                    "laddr": [
+                        "::",
+                        123
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 3304,
+                    "laddr": [
+                        "127.0.0.1",
+                        5354
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 3080,
+                    "laddr": [
+                        "0.0.0.0",
+                        49668
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 13716,
+                    "laddr": [
+                        "192.168.12.140",
+                        61905
+                    ],
+                    "raddr": [
+                        "216.24.57.251",
+                        443
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 7592,
+                    "laddr": [
+                        "192.168.12.140",
+                        2177
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 9384,
+                    "laddr": [
+                        "127.0.0.1",
+                        59825
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 14028,
+                    "laddr": [
+                        "0.0.0.0",
+                        5353
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 23660,
+                    "laddr": [
+                        "127.0.0.1",
+                        5550
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 10872,
+                    "laddr": [
+                        "::1",
+                        60114
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 3080,
+                    "laddr": [
+                        "0.0.0.0",
+                        60030
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 0,
+                    "laddr": [
+                        "192.168.12.140",
+                        61921
+                    ],
+                    "raddr": [
+                        "3.173.21.63",
+                        443
+                    ],
+                    "status": "TIME_WAIT"
+                },
+                {
+                    "pid": 6512,
+                    "laddr": [
+                        "127.0.0.1",
+                        58692
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 4004,
+                    "laddr": [
+                        "::",
+                        3702
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 3304,
+                    "laddr": [
+                        "::1",
+                        5353
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 5404,
+                    "laddr": [
+                        "::1",
+                        1900
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 1332,
+                    "laddr": [
+                        "192.168.12.140",
+                        55766
+                    ],
+                    "raddr": [
+                        "192.168.12.107",
+                        8009
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 0,
+                    "laddr": [
+                        "192.168.12.140",
+                        62092
+                    ],
+                    "raddr": [
+                        "192.168.12.4",
+                        49668
+                    ],
+                    "status": "TIME_WAIT"
+                },
+                {
+                    "pid": 916,
+                    "laddr": [
+                        "0.0.0.0",
+                        135
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 4,
+                    "laddr": [
+                        "0.0.0.0",
+                        5357
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 1848,
+                    "laddr": [
+                        "127.0.0.1",
+                        57895
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 772,
+                    "laddr": [
+                        "::",
+                        49669
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 17780,
+                    "laddr": [
+                        "::",
+                        58308
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 772,
+                    "laddr": [
+                        "127.0.0.1",
+                        62197
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 3304,
+                    "laddr": [
+                        "127.0.0.1",
+                        5354
+                    ],
+                    "raddr": [
+                        "127.0.0.1",
+                        49691
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 5404,
+                    "laddr": [
+                        "::1",
+                        59562
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 4,
+                    "laddr": [
+                        "192.168.12.140",
+                        139
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 4320,
+                    "laddr": [
+                        "127.0.0.1",
+                        5939
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 3980,
+                    "laddr": [
+                        "0.0.0.0",
+                        7680
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 1332,
+                    "laddr": [
+                        "0.0.0.0",
+                        59230
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 1332,
+                    "laddr": [
+                        "192.168.12.140",
+                        61690
+                    ],
+                    "raddr": [
+                        "104.18.39.21",
+                        443
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 28972,
+                    "laddr": [
+                        "127.0.0.1",
+                        60095
+                    ],
+                    "raddr": [
+                        "127.0.0.1",
+                        60096
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 13716,
+                    "laddr": [
+                        "127.0.0.1",
+                        58129
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 1332,
+                    "laddr": [
+                        "192.168.12.140",
+                        61952
+                    ],
+                    "raddr": [
+                        "18.97.36.2",
+                        443
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 1848,
+                    "laddr": [
+                        "127.0.0.1",
+                        58215
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 15300,
+                    "laddr": [
+                        "0.0.0.0",
+                        54278
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 0,
+                    "laddr": [
+                        "192.168.12.140",
+                        61932
+                    ],
+                    "raddr": [
+                        "108.157.4.104",
+                        443
+                    ],
+                    "status": "TIME_WAIT"
+                },
+                {
+                    "pid": 10872,
+                    "laddr": [
+                        "127.0.0.1",
+                        60137
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 1332,
+                    "laddr": [
+                        "192.168.12.140",
+                        55769
+                    ],
+                    "raddr": [
+                        "192.168.12.106",
+                        8009
+                    ],
+                    "status": "ESTABLISHED"
+                },
+                {
+                    "pid": 4004,
+                    "laddr": [
+                        "::",
+                        59568
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 4320,
+                    "laddr": [
+                        "::",
+                        50546
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 692,
+                    "laddr": [
+                        "::",
+                        49665
+                    ],
+                    "raddr": [],
+                    "status": "LISTEN"
+                },
+                {
+                    "pid": 3792,
+                    "laddr": [
+                        "127.0.0.1",
+                        60649
+                    ],
+                    "raddr": [],
+                    "status": "NONE"
+                },
+                {
+                    "pid": 14912,
+                    "laddr": [
+                        "192.168.12.140",
+                        61902
+                    ],
+                    "raddr": [
+                        "192.168.12.59",
+                        8009
+                    ],
+                    "status": "ESTABLISHED"
+                }
+            ]
+        },
+        "dependencies": [
+            {
+                "name": "python",
+                "installed": false
+            },
+            {
+                "name": "java",
+                "installed": false
+            },
+            {
+                "name": "node",
+                "installed": false
+            },
+            {
+                "name": "npm",
+                "installed": false
+            },
+            {
+                "name": "docker",
+                "installed": false
+            },
+            {
+                "name": "git",
+                "installed": false
+            },
+            {
+                "name": "dotnet",
+                "installed": false
+            },
+            {
+                "name": "pip",
+                "installed": false
+            },
+            {
+                "name": "conda",
+                "installed": false
+            },
+            {
+                "name": "ruby",
+                "installed": false
+            },
+            {
+                "name": "perl",
+                "installed": false
+            }
+        ],
+        "performance": {
+            "cpu_readings": [
+                4.7,
+                10.2,
+                11.7,
+                4.7,
+                14.0
+            ],
+            "cpu_avg": 9.059999999999999,
+            "ram_percent": 85.8,
+            "disk_read_mb": 1293691.15,
+            "disk_write_mb": 500130.17
+        },
+        "auto_fix": {
+            "attempted": true,
+            "fixes_applied": []
+        }
+    },
+    "errors": [],
+    "warnings": [
+        "Hohe RAM-Auslastung: 85.8%",
+        "Wenig freier Speicherplatz: 4.200000000000003% frei"
+    ],
+    "suggestions": [
+        "RAM-Auslastung ist hoch. Erwägen Sie RAM-Erweiterung."
+    ]
+}
